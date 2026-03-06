@@ -1,0 +1,9 @@
+{{- define "backend-chart.name" -}}
+backend
+{{- end }}
+ 
+{{- define "backend-chart.fullname" -}}
+{{ .Release.Name }}-backend
+{{- end }}
+ 
+ 
